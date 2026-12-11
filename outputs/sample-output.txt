@@ -1,0 +1,115 @@
+==============================================
+  IPL Stats Analyzer  (2008 - 2026)
+==============================================
+Loaded: 1243 matches, 295669 deliveries, 811 players, 16 teams.
+Seasons: 2008 - 2026
+
+--- Top 10 Run Scorers (All Seasons) ---
+Rank  Player / Team                  Runs
+------------------------------------------------
+1     V Kohli                        9346
+2     RG Sharma                      7331
+3     S Dhawan                       6769
+4     DA Warner                      6567
+5     KL Rahul                       5828
+6     SK Raina                       5536
+7     MS Dhoni                       5439
+8     AM Rahane                      5367
+9     AB de Villiers                 5181
+10    SV Samson                      5181
+
+--- Top 10 Wicket Takers (All Seasons) ---
+Rank  Player / Team                  Wickets
+------------------------------------------------
+1     YS Chahal                      233
+2     B Kumar                        226
+3     SP Narine                      209
+4     PP Chawla                      192
+5     JJ Bumrah                      190
+6     R Ashwin                       187
+7     DJ Bravo                       183
+8     RA Jadeja                      180
+9     Rashid Khan                    179
+10    A Mishra                       174
+
+--- Most Fours (All Seasons) ---
+Rank  Player / Team                  Fours
+------------------------------------------------
+1     V Kohli                        847
+2     S Dhawan                       768
+3     DA Warner                      663
+4     RG Sharma                      661
+5     AM Rahane                      540
+6     KL Rahul                       509
+7     SK Raina                       506
+8     G Gambhir                      492
+9     SA Yadav                       482
+10    RV Uthappa                     481
+
+--- Most Sixes (All Seasons) ---
+Rank  Player / Team                  Sixes
+------------------------------------------------
+1     CH Gayle                       359
+2     RG Sharma                      324
+3     V Kohli                        317
+4     MS Dhoni                       264
+5     AB de Villiers                 253
+6     SV Samson                      243
+7     KL Rahul                       239
+8     DA Warner                      236
+9     KA Pollard                     224
+10    AD Russell                     223
+
+--- Most Wins by Team (All Seasons) ---
+Rank  Player / Team                  Wins
+------------------------------------------------
+1     Mumbai Indians                 157
+2     Chennai Super Kings            148
+3     Royal Challengers Bengaluru    145
+4     Kolkata Knight Riders          142
+5     Sunrisers Hyderabad            132
+6     Delhi Capitals                 129
+7     Punjab Kings                   129
+8     Rajasthan Royals               125
+9     Gujarat Titans                 47
+10    Lucknow Super Giants           34
+
+--- Most Fours 2026 ---
+Rank  Player / Team                  Fours
+------------------------------------------------
+1     B Sai Sudharsan                75
+2     Shubman Gill                   74
+3     V Kohli                        73
+4     V Suryavanshi                  63
+5     Ishan Kishan                   60
+
+--- Most Sixes 2026 ---
+Rank  Player / Team                  Sixes
+------------------------------------------------
+1     V Suryavanshi                  72
+2     Abhishek Sharma                43
+3     RM Patidar                     42
+4     RD Rickelton                   38
+5     MR Marsh                       36
+
+--- Season Summary 2026 ---
+Matches played : 74
+Champion       : Royal Challengers Bengaluru
+Runner-up      : Gujarat Titans
+Orange Cap     : V Suryavanshi (776 runs)
+Purple Cap     : K Rabada (29 wickets)
+
+--- Season Summary 2025 ---
+Matches played : 74
+Champion       : Royal Challengers Bengaluru
+Runner-up      : Punjab Kings
+Orange Cap     : B Sai Sudharsan (759 runs)
+Purple Cap     : M Prasidh Krishna (25 wickets)
+
+--- Season Summary 2024 ---
+Matches played : 71
+Champion       : Kolkata Knight Riders
+Runner-up      : Sunrisers Hyderabad
+Orange Cap     : V Kohli (741 runs)
+Purple Cap     : HV Patel (24 wickets)
+
